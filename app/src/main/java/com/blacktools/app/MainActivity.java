@@ -63,7 +63,7 @@ public class MainActivity extends Activity {
         title.setGravity(Gravity.CENTER);
         layout.addView(title);
 
-        TextView subtitle = text("ANDROID GAMING COMPANION  •  v1.0.1", 12);
+        TextView subtitle = text("ANDROID GAMING COMPANION  •  v1.0.2", 12);
         subtitle.setGravity(Gravity.CENTER);
         layout.addView(subtitle);
 
